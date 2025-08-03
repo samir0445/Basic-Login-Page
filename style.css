@@ -1,0 +1,92 @@
+body{
+    margin-top: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form{
+    width: 300px;
+    height: 400px;
+    padding: 20px;
+    background: rgb(241, 241, 200);
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+    border-radius: 10px;
+    border: 2px solid #323232;
+    box-shadow: 4px 4px  rgb(57, 52, 52);
+
+
+}
+.title{
+    color: #323232;
+    font-weight: 900;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.title span{
+    color: #595757;
+    font-weight: 600;
+    font-size: 17px;
+}
+.input{
+    width: 250px;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid rgb(129, 127, 127);
+    font-size: 15px;
+    font-weight: 500;
+    color:#565454;
+    padding: 5px 10px;
+    outline : none;
+
+}
+.input::placeholder{
+    color:rgb(114, 112, 112) ;
+    opacity: 0.8;
+}
+.input:focus{
+    border: 2px  solid rgb(118, 250, 118);
+}
+.login-with{
+    display: flex;
+    gap: 60px;
+    padding: 20px;
+    
+}
+.button-log{
+    
+    cursor: pointer;
+    height: 40px;
+    width: 40px;
+    border-radius: 100%;
+    border: 2px solid rgb(52, 51, 51);
+    background-color: rgb(4, 136, 92);
+    color: rgb(30, 28, 28);
+    font-size: 25px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 4px 4px rgb(47, 47, 47);
+}
+.button-log:active , .button-confirm:active{
+     border: 0px 0px rgb(109, 108, 108);
+     transform: translate(3px,3px);
+}
+.button-confirm{
+    margin: 30px auto 0 auto;
+    width: 120px;
+    height: 40px;
+    cursor: pointer;
+    background-color: rgb(66, 200, 156);
+    font-size: 17px;
+    font-weight: 600 ;
+    border: 2px solid rgb(77, 75, 75);
+    box-shadow: 4px 4px black;
+    border-radius: 10px;
+    color: #0f0505;
+}
